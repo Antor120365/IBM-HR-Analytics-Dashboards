@@ -23,4 +23,4 @@ Developed an interactive HR Analytics Dashboard using Power BI to analyze employ
 
 ## Dashboard Preview
 
-![IBM HR Dashboard](Screenshot.png)
+![IBM HR Dashboard](Screenshot.png)](https://github.com/Antor120365/IBM-HR-Analytics-Dashboards)
