@@ -20,3 +20,7 @@ Developed an interactive HR Analytics Dashboard using Power BI to analyze employ
 - Department Performance
 - Job Satisfaction Analysis
 - Workforce Overview
+
+## Dashboard Preview
+
+![IBM HR Dashboard](Screenshot.png)
